@@ -1,0 +1,122 @@
+*{
+    background-color: rgb(19, 19, 19);
+    color: aliceblue;
+}
+.head{
+    margin-left: 30px;
+    font-size:50px;
+    margin-top:3%;
+}
+
+.blue{
+    display: flex;
+    justify-content: first baseline;
+
+}
+.feat{
+    position: absolute;
+    left: 300px;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-left: 130px;
+    cursor: pointer;
+}
+.com{
+font-size: 30px;
+position: absolute;
+left:700px ;
+margin-top:70px ;
+cursor: pointer;
+
+}
+.rea{
+    font-size: 30px;
+    position: absolute;
+    left: 970px;
+    margin-top: 70px;
+    cursor: pointer;
+}
+.docs{
+    font-size: 30px;
+    position: absolute;
+    left: 1300px;
+    margin-top: 70px;
+    cursor: pointer;
+}
+#two{
+    background-color: rgb(18, 226, 157);
+    color: aliceblue;
+    padding: 30px 35px;
+    border-radius: 30px;
+    margin-left: 1550px;
+position: absolute;
+top:63px;
+cursor: pointer;
+}
+#que{
+    padding:10px 60px;
+    border-radius: 80px;
+    border-color: aquamarine;
+    font-size: 25px;
+    margin-left: 25%;
+    margin-top: 5%;
+    cursor: pointer;
+    
+}
+    H2{
+        font-size: 80px;
+        margin-left: 380px;
+        position: absolute;
+        top: 250px;
+    }
+    #fo{
+        font-size: 24px;
+        position: absolute;
+        top: 490px;
+        margin-left:380px;
+    }
+    #eww{
+        padding:20px 30px ;
+        border-radius: 30px;
+        border-color: beige;
+        position: absolute;
+        top: 600px;
+        left: 380px;
+        cursor: pointer;
+        
+    }
+    #yes{
+        padding: 20px 40px;
+        border-radius:30px ;
+        background-color: rgb(236, 233, 233);
+        color: rgb(19, 219, 152);
+        position: absolute;
+        top: 600px;
+left: 620px;
+cursor: pointer;
+font-size: 15px;
+    }
+spline-viewer{
+        position: absolute;
+        top: 150px;
+        right: 150px;
+        height:600px;
+        width: 550px;
+        margin-left:500px;
+    }
+    #que:hover{
+    
+ background-color: rgb(94, 237, 189);
+    }
+.feat:hover{
+    color: aquamarine;
+}
+    .com:hover{
+        color: aquamarine;
+    }
+    .rea:hover{
+        color: aquamarine;
+    }
+    .docs:hover{
+        color: aquamarine;
+    }
